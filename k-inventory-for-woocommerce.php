@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:          K inventory for WooCommerce
+ * Plugin Name:          K inventory: Order Picking for WooCommerce
  * Plugin URI:           https://www.k-inventory.com/logiciel-de-stock-et-inventaire-e-commerce-retail
  * Description:          Connects WooCommerce to K inventory: orders are sent for picking, products are kept in line with stock references, and the picking status comes back into the order.
- * Version:              1.0.0
+ * Version:              1.0.1
  * Author:               K inventory
  * Author URI:           https://www.k-inventory.com
  * License:              GPL-2.0-or-later
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'KINV_VERSION', '1.0.0' );
+define( 'KINV_VERSION', '1.0.1' );
 define( 'KINV_PLUGIN_FILE', __FILE__ );
 define( 'KINV_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 

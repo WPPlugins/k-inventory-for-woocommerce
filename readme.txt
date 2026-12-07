@@ -1,15 +1,15 @@
-=== K inventory for WooCommerce ===
+=== K inventory: Order Picking for WooCommerce ===
 Contributors: kinventory
-Tags: woocommerce, inventory management, order picking, warehouse, stock management
+Tags: order picking, pick and pack, order fulfillment, order management, inventory management
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Send WooCommerce orders to K inventory for picking, list your products in K inventory, and get the picking status back in the order.
+Pick WooCommerce orders from real stock with the K inventory mobile app. Orders go out for picking, the picking status comes back in the order.
 
 == Description ==
 
@@ -38,7 +38,7 @@ A key created by hand in K inventory can also be set up manually.
 
 == Installation ==
 
-1. In WordPress, go to **Plugins > Add New Plugin**, search for *K inventory for WooCommerce*, then click **Install Now** and **Activate**. Or upload the ZIP file under **Plugins > Add New Plugin > Upload Plugin**.
+1. In WordPress, go to **Plugins > Add New Plugin**, search for *K inventory*, then click **Install Now** and **Activate**. Or upload the ZIP file under **Plugins > Add New Plugin > Upload Plugin**.
 2. Go to **WooCommerce > Settings > Integration > K inventory**, or click **Settings** under the plugin in the list of plugins.
 3. Click **Connect to K inventory**, sign in (or start a free trial), check the operations the shop will be allowed to perform and click **Authorize**.
 4. Back in WooCommerce, click **Send my products to K inventory**. Afterwards, each product you save is sent by itself.
@@ -134,6 +134,9 @@ Terms of use: https://www.k-inventory.com/en/general-terms-condition-sale
 Privacy policy: https://www.k-inventory.com/en/privacy-policy
 
 == Changelog ==
+
+= 1.0.1 =
+* New name, tags and short description that put order picking forward. No change in how the plugin works.
 
 = 1.0.0 =
 * First release: one-click connection, orders sent for picking, products synchronized with stock references, picking status in the order notes, orders completed once shipped.
