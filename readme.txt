@@ -1,11 +1,11 @@
 === K inventory: Order Picking for WooCommerce ===
 Contributors: kinventory
-Tags: order picking, pick and pack, order fulfillment, order management, inventory management
+Tags: order picking, picking, pick and pack, order fulfillment, order management
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -23,6 +23,10 @@ This plugin connects your WooCommerce shop to K inventory:
 * **The picking status comes back** into the WooCommerce order as an order note, every fifteen minutes, and the order is completed once K inventory has shipped all of it.
 
 Simple products and product variations are sent, including drafts and private products. A line whose identifier is unknown to K inventory is left out of the order and reported in an order note.
+
+= Order picking with the mobile app =
+
+Your pickers find the orders to pick in the K inventory mobile app, with the location of every item. They pick from the real stock of K inventory, and the picking status comes back into the WooCommerce order, without retyping anything.
 
 = What goes where =
 
@@ -46,6 +50,10 @@ A key created by hand in K inventory can also be set up manually.
 WooCommerce 8.0 or later is required, with or without High-Performance Order Storage.
 
 == Frequently Asked Questions ==
+
+= Who picks the orders? =
+
+Your team, with the K inventory mobile app: each order sent for picking appears there with the location of every item. The plugin sends the orders and brings the picking status back into the order.
 
 = Do I need a K inventory account? =
 
@@ -134,6 +142,9 @@ Terms of use: https://www.k-inventory.com/en/general-terms-condition-sale
 Privacy policy: https://www.k-inventory.com/en/privacy-policy
 
 == Changelog ==
+
+= 1.0.2 =
+* New picking tag, and the description explains how your team picks the orders. No change in how the plugin works.
 
 = 1.0.1 =
 * New name, tags and short description that put order picking forward. No change in how the plugin works.
